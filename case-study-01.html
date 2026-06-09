@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Performance Marketing Case Study | 25% Sales Growth & 7x ROAS</title>
+  <meta name="description" content="How a data-driven digital marketing strategy increased sales by 25%, reduced customer acquisition cost by 50%, and improved ROAS by 7x through targeted campaigns and website optimization." />
+  <meta name="keywords" content="performance marketing, digital marketing case study, ROAS improvement, customer acquisition cost, social media campaigns, paid advertising, SEO, brand awareness" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #0d0d0d;
+      --paper: #f5f2ec;
+      --accent: #e84b2a;
+      --gold: #c9a84c;
+      --mid: #6b6660;
+      --rule: rgba(13,13,13,0.12);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ── HEADER ── */
+    header {
+      border-bottom: 1px solid var(--rule);
+      padding: 1.4rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      background: var(--paper);
+      z-index: 100;
+    }
+    .label {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--mid);
+    }
+    .case-tag {
+      background: var(--ink);
+      color: var(--paper);
+      font-family: 'Syne', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      padding: 0.35rem 0.8rem;
+      text-transform: uppercase;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      padding: 5rem 2rem 4rem;
+      max-width: 900px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .hero-eyebrow {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.4rem;
+    }
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2.4rem, 6vw, 4.2rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.8rem;
+    }
+    h1 em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--mid);
+    }
+    .hero-intro {
+      font-size: 1.15rem;
+      font-weight: 300;
+      color: #3a3632;
+      max-width: 640px;
+      line-height: 1.75;
+      border-left: 3px solid var(--accent);
+      padding-left: 1.4rem;
+    }
+
+    /* ── DIVIDER ── */
+    .rule { border: none; border-top: 1px solid var(--rule); margin: 0 2rem; }
+
+    /* ── METRICS STRIP ── */
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    .metric {
+      padding: 3rem 2rem 3rem 0;
+      border-right: 1px solid var(--rule);
+      animation: fadeUp 0.6s ease both;
+    }
+    .metric:last-child { border-right: none; padding-left: 2rem; padding-right: 0; }
+    .metric:nth-child(2) { padding-left: 2rem; }
+    .metric:nth-child(1) { animation-delay: 0.1s; }
+    .metric:nth-child(2) { animation-delay: 0.2s; }
+    .metric:nth-child(3) { animation-delay: 0.3s; }
+    .metric-num {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2.8rem, 7vw, 4.5rem);
+      font-weight: 800;
+      line-height: 1;
+      color: var(--ink);
+      letter-spacing: -0.03em;
+    }
+    .metric-num span { color: var(--accent); }
+    .metric-label {
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--mid);
+      margin-top: 0.6rem;
+      text-transform: uppercase;
+    }
+
+    /* ── SECTION LAYOUT ── */
+    .section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+    }
+    h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      margin-bottom: 1.5rem;
+    }
+    h2 .num {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+    p { color: #3a3632; margin-bottom: 1.1rem; }
+
+    /* ── CHALLENGE / SOLUTION SPLIT ── */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    @media (max-width: 620px) {
+      .two-col { grid-template-columns: 1fr; gap: 2rem; }
+      .metrics { grid-template-columns: 1fr; }
+      .metric { border-right: none; border-bottom: 1px solid var(--rule); padding: 2rem 0; }
+      .metric:last-child { border-bottom: none; }
+    }
+
+    /* ── STRATEGY CARDS ── */
+    .strategy-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5px;
+      background: var(--rule);
+      border: 1px solid var(--rule);
+      margin-top: 2rem;
+    }
+    @media (max-width: 620px) { .strategy-grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--paper);
+      padding: 2rem;
+      transition: background 0.2s;
+    }
+    .card:hover { background: #edeae2; }
+    .card-icon {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+    .card h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.6rem;
+      letter-spacing: -0.01em;
+    }
+    .card p { font-size: 0.9rem; color: var(--mid); margin-bottom: 0; }
+
+    /* ── RESULTS HIGHLIGHT ── */
+    .results-block {
+      background: var(--ink);
+      color: var(--paper);
+      padding: 3.5rem 2.5rem;
+      margin-top: 2rem;
+    }
+    .results-block h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin-bottom: 1.5rem;
+      color: var(--paper);
+    }
+    .results-list { list-style: none; display: flex; flex-direction: column; gap: 1rem; }
+    .results-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      font-size: 0.95rem;
+      font-weight: 300;
+      color: #ccc8c1;
+      line-height: 1.6;
+    }
+    .results-list li::before {
+      content: '→';
+      color: var(--accent);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 0.05rem;
+    }
+    .results-list strong { color: var(--paper); font-weight: 500; }
+
+    /* ── TAKEAWAY ── */
+    .takeaway {
+      background: var(--gold);
+      padding: 2.5rem 2.5rem;
+      margin-top: 2rem;
+    }
+    .takeaway p {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      max-width: 900px;
+      margin: 2rem auto 0;
+    }
+    footer span { font-size: 0.8rem; color: var(--mid); }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero { animation: fadeUp 0.7s ease both; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <span class="label">Performance Marketing</span>
+    <span class="case-tag">Case Study — 01</span>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="hero-eyebrow">Digital Growth Strategy</p>
+    <h1>How We Turned a Brand's<br/><em>Digital Slump</em> Into<br/>Measurable Growth</h1>
+    <p class="hero-intro">
+      A struggling digital presence. Rising acquisition costs. Flat sales.
+      Here's exactly what we did — and the numbers that followed.
+    </p>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- METRICS -->
+  <div class="metrics" aria-label="Key results">
+    <div class="metric">
+      <div class="metric-num"><span>+25%</span></div>
+      <div class="metric-label">Sales Growth</div>
+    </div>
+    <div class="metric">
+      <div class="metric-num"><span>−50%</span></div>
+      <div class="metric-label">Customer Acquisition Cost</div>
+    </div>
+    <div class="metric">
+      <div class="metric-num"><span>7×</span></div>
+      <div class="metric-label">Return on Ad Spend</div>
+    </div>
+  </div>
+
+  <hr class="rule" />
+
+  <!-- CHALLENGE & OBJECTIVE -->
+  <section class="section">
+    <div class="two-col">
+      <div>
+        <h2><span class="num">01 — Challenge</span>The Problem We Were Hired to Solve</h2>
+        <p>The brand had solid products but a weak digital footprint. Paid campaigns were burning budget with diminishing returns, organic reach was minimal, and the website wasn't converting visitors into buyers.</p>
+        <p>Customer acquisition costs were climbing while revenue stayed flat — a dangerous direction for any growing business.</p>
+      </div>
+      <div>
+        <h2><span class="num">02 — Objective</span>What Success Had to Look Like</h2>
+        <p>We defined three non-negotiable goals from day one: grow brand awareness in target segments, bring acquisition costs down significantly, and make every advertising rupee work harder.</p>
+        <p>Vanity metrics were off the table. Every action had to connect back to revenue and efficiency.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- STRATEGY -->
+  <section class="section">
+    <h2><span class="num">03 — Strategy</span>The Four Pillars We Built On</h2>
+    <p>Rather than isolated tactics, we designed an integrated system where each channel supported the others. Here's what that looked like in practice:</p>
+
+    <div class="strategy-grid" role="list">
+      <div class="card" role="listitem">
+        <span class="card-icon" aria-hidden="true">🎯</span>
+        <h3>Targeted Social Media Campaigns</h3>
+        <p>Audience segmentation based on intent signals, not just demographics. Creative tested in rapid cycles to surface what actually stopped the scroll and drove clicks.</p>
+      </div>
+      <div class="card" role="listitem">
+        <span class="card-icon" aria-hidden="true">📢</span>
+        <h3>Paid Advertising Overhaul</h3>
+        <p>Restructured campaigns with tighter ad groups, negative keyword hygiene, and bidding strategies aligned to conversion value — not just traffic volume.</p>
+      </div>
+      <div class="card" role="listitem">
+        <span class="card-icon" aria-hidden="true">✍️</span>
+        <h3>Content Marketing</h3>
+        <p>Built a content engine that served both SEO and buyer education — answering real questions at every stage of the funnel to reduce drop-off and build trust.</p>
+      </div>
+      <div class="card" role="listitem">
+        <span class="card-icon" aria-hidden="true">⚡</span>
+        <h3>Website Conversion Optimization</h3>
+        <p>Speed improvements, sharper copy, clearer CTAs, and friction removal at checkout. The site was rebuilt to convert the traffic we were already paying for.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule" />
+
+  <!-- RESULTS -->
+  <section class="section">
+    <h2><span class="num">04 — Results</span>What the Numbers Said After</h2>
+    <p>Within the campaign period, the strategy delivered results across all three core KPIs — with the efficiency gains being especially significant for long-term scaling.</p>
+
+    <div class="results-block" role="region" aria-label="Campaign results">
+      <h3>Campaign Outcomes</h3>
+      <ul class="results-list">
+        <li><strong>Sales grew by 25%</strong> — driven by higher-quality traffic and a website that finally converted visitors into buyers.</li>
+        <li><strong>Customer acquisition cost dropped by 50%</strong> — achieved through sharper targeting, better creative, and eliminating wasted spend.</li>
+        <li><strong>ROAS improved 7×</strong> — every rupee invested in paid media returned seven times its value, validating the structural campaign changes.</li>
+        <li><strong>Brand perception improved</strong> — consistent messaging across channels strengthened credibility and repeat purchase intent.</li>
+      </ul>
+    </div>
+
+    <div class="takeaway">
+      <p>Key insight: The biggest wins didn't come from spending more — they came from spending smarter, measuring what mattered, and making the funnel work end-to-end.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>Performance Marketing · Case Study 01</span>
+    <span>Digital Strategy · Paid Media · Content · CRO</span>
+  </footer>
+
+</body>
+</html>
